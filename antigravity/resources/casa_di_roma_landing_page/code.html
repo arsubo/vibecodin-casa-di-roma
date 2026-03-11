@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Casa di Roma | Authentic Italian Excellence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c75605",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
+<div class="relative flex min-h-screen flex-col">
+<header class="sticky top-0 z-50 w-full border-b border-primary/20 bg-background-dark/80 backdrop-blur-md px-6 md:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+<h2 class="text-slate-100 text-xl font-bold tracking-tight">Casa di Roma</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="#menu">Menu</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="#heritage">Heritage</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium" href="#gallery">Gallery</a>
+<a class="text-slate-300 hover:text-primary transition-colors text-sm font-medium text-primary" href="#reservations">Reservations</a>
+</nav>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-lg text-sm font-bold transition-all transform hover:scale-105">
+                    Book a Table
+                </button>
+</div>
+</header>
+<section class="relative h-[85vh] flex items-center justify-center text-center px-6">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-background-dark/60 via-background-dark/40 to-background-dark z-10"></div>
+<img alt="Restaurant Atmosphere" class="w-full h-full object-cover" data-alt="Luxurious dark Italian restaurant interior with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyuwuccsBGwe22ltoSUZs9teNheIcssxHkJPiVXHozBVVnLJyF8F351nDaNKpPPF3-F24J1A_TPOy7Boce7yGr6_im3nHTS-FEk4_Nld8PSjaB6vQ2LqbB854Ld2D4QpmH8Mq0SgnlL4IB8OmAKbEEDQkJp-UL_saYA10-APRjgtCcLi42HLoJtc-PjbXYwVV1OG0kESVWo69XeTBTD-FtgDHVj0gBdWF-nqHrAszU51OMCla5KfIkXjS-j-tXi38QXlwvxYiUTHs"/>
+</div>
+<div class="relative z-20 max-w-4xl space-y-6">
+<h1 class="text-white text-5xl md:text-7xl font-black leading-tight tracking-tight">
+                    Savor Italy. <span class="text-primary">Live the Moment.</span>
+</h1>
+<p class="text-slate-200 text-lg md:text-xl font-light max-w-2xl mx-auto">
+                    At Casa di Roma, every table is an invitation to slow down, gather, and enjoy authentic Italian flavor.
+                </p>
+<div class="pt-8">
+<button class="bg-primary text-white px-10 py-4 rounded-xl text-lg font-bold shadow-2xl shadow-primary/20 hover:bg-primary/90 transition-all">
+                        Reserve Your Table
+                    </button>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 md:px-20 bg-background-dark" id="menu">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-primary/20 pb-8">
+<div>
+<h2 class="text-primary text-sm font-bold uppercase tracking-widest mb-2">The Gastronomy</h2>
+<h3 class="text-4xl font-bold text-white">Signature Dishes</h3>
+</div>
+<div class="flex gap-8 mt-6 md:mt-0 overflow-x-auto">
+<button class="text-primary border-b-2 border-primary pb-2 font-bold whitespace-nowrap">Antipasti</button>
+<button class="text-slate-400 hover:text-white transition-colors pb-2 font-bold whitespace-nowrap">Primi</button>
+<button class="text-slate-400 hover:text-white transition-colors pb-2 font-bold whitespace-nowrap">Secondi</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-xl mb-4 aspect-[4/3] relative">
+<img alt="Bruschetta" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Gourmet bruschetta with tomatoes and fresh basil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9BWvusY3Rn-p9RLoL4RozoO1UTUg235Nt04OU8glIHcL0bPB78DGELhIaqt6QGGWOQBrb8aXOL2K5YBF48LqxhiTlhFupzs1OnRr_jYNxHR6GJKwmtZt_C7l8TLjH-o1Hc-SpNjrd1NH4m7raTetiSbnUEo_k2R0p1IbIRCtKnZopWxQZhrxPj2HmLzzCHpNGGVIilZzySu_AxmPgP2K5SVri5qNLj-YSoTnNI4UzfXOauBT7T7D7ryf3EveZKwZOXr02SYHMkFk"/>
+</div>
+<h4 class="text-white text-xl font-bold mb-1">Bruschetta Romana</h4>
+<p class="text-slate-400 text-sm font-light">Toasted sourdough with heirloom tomatoes and hand-torn basil</p>
+</div>
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-xl mb-4 aspect-[4/3] relative">
+<img alt="Pasta" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Fresh pasta cacio e pepe in a dark bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeOHGicUaHTniE_mT-KXJXc34eam3gdZI-eJFkYDKexqupBlgB9SH_2ExUqjTCEg8G7Bwi4ZO8IXlUZ1YXb_c2VjtHsRcjzMrW7gpRwOJ4C93yjOyRrxM2jkZCmit0nVrz8XVUMVnaSUfhCLhQFzI-xQ-ndeE02yIcGOcua57m0IAKOroigR_BNo8O5tAWPKgnzKy2clYYlyRhuN6RDX9hL752TPa_vKxuntBB26xwE3vmZE5_Sq9tNXPhebwnN1neoEPiE3c3g4k"/>
+</div>
+<h4 class="text-white text-xl font-bold mb-1">Tonnarelli Cacio e Pepe</h4>
+<p class="text-slate-400 text-sm font-light">Hand-rolled pasta with aged pecorino romano and cracked black pepper</p>
+</div>
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-xl mb-4 aspect-[4/3] relative">
+<img alt="Saltimbocca" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Elegant veal dish with prosciutto and sage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByWQd7fMChoWD4Vyt9gFLJrrm8lW65B08bGCvqJJ7fIFvjk-EQXdmFiKme9obn15gw9XFh_apwQ07bsn4CZ7Eksl79OK2L_UNWZ9DkqKdE1lCLgBjh5aIsQx88SI050Ez7qN15sMp8EOz-laMI0S8i6mrStuqtkJHo9ECi_DNQPpMQU1aaQfKIf_Z4rns4fSv1v2RPo2rVGJGJ6XuEDwJzInjTEkn-uCA1cviPK4_tiRE_TH3hLD7a2VX2CxLrm53qKNNvlz1ygtU"/>
+</div>
+<h4 class="text-white text-xl font-bold mb-1">Saltimbocca alla Romana</h4>
+<p class="text-slate-400 text-sm font-light">Veal medallions wrapped in prosciutto di Parma and garden sage</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 md:px-20 bg-primary/5" id="heritage">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary"></div>
+<img alt="Our Heritage" class="rounded-xl shadow-2xl relative z-10" data-alt="Black and white photo of a traditional Italian chef in Rome" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUft6W0GHUW5t_ZJa5sN_IfHa5V5JLmhykKctRthR31WPo0DizYajEFfDVQdt3RZv2NEADdRwhS9hGr6aoqB9daioATbXEwfISeLqcIRoSvxuKwxfkcgVPhP9lK7LkNyHf2wpMGYtUVAez14MAODkHuXMDm_h0Dri4hebEJb_ZSZYJyOsgH7DbEDEzcmKk_jcM4TXC1GpAFJtLq5xyndTB5PV6vMRURgt_yFLLw5ySw0TaD0Q_kRar9VQpgRiTR9g3a7XB9tjPtZg"/>
+</div>
+<div class="space-y-6">
+<h2 class="text-primary text-sm font-bold uppercase tracking-widest">Our Story</h2>
+<h3 class="text-4xl font-bold text-white leading-tight">Our Roman Heritage</h3>
+<p class="text-slate-300 font-light leading-relaxed">
+                        Founded in the heart of Rome in 1954, Casa di Roma began as a small family trattoria. Our recipes have been passed down through three generations, preserving the culinary secrets of the Eternal City.
+                    </p>
+<p class="text-slate-300 font-light leading-relaxed">
+                        Today, we bring that same passion for quality and tradition to your table. We source our flour from Umbria, our oil from Tuscany, and our inspiration from the vibrant streets of Rome.
+                    </p>
+<button class="flex items-center gap-2 text-primary font-bold group">
+                        Read full story <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<section class="py-16 bg-primary/20 border-y border-primary/30">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-5xl text-primary">local_fire_department</span>
+<div>
+<h4 class="text-2xl font-bold text-white">Seasonal Special: White Truffle Week</h4>
+<p class="text-slate-300">Experience the rare Alba white truffle, shaved tableside on our signature risotto.</p>
+</div>
+</div>
+<button class="bg-primary text-white px-8 py-3 rounded-lg font-bold hover:bg-primary/90 transition-colors">
+                    View Seasonal Menu
+                </button>
+</div>
+</section>
+<section class="py-24 px-6 md:px-20" id="gallery">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-primary text-sm font-bold uppercase tracking-widest mb-2">Visuals</h2>
+<h3 class="text-4xl font-bold text-white">The Ambiance</h3>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+<div class="col-span-2 row-span-2 rounded-xl overflow-hidden relative group">
+<img alt="Interior" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" data-alt="Cinematic wide shot of the main dining room with candles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGOIGjrIzUjWciwO4Oqo-lXxPa0aYrNskiKxsP3MIGqqAvfhRNM3Yk5x_Zy_ab-eVAljutPPgrFtxcf-MlSa4XbmkOjJ-bxz_N51593zDjIM30TN_28_-UkmrrybT__PDFmLvg7YiY0lXyFZLj9FsHzb0zlQ7YvScr2maPIcJ1E5SuWAVyAMxXypcX6XWlTGU8lX0w78lzZMA3GBkdsctHOruqF2AcYrFGnDPCwKsvrwiKfX7eihPviwBqdfRZPkoHv0PrCMrPzn4"/>
+</div>
+<div class="rounded-xl overflow-hidden relative group">
+<img alt="Detail" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" data-alt="Close up of a wine glass and a candle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhq5nmTia99u7Xf27eb3uHKnyFP_JBJns_xS3es1FHB2Q8ezVdU7RBVvdYW8AEt3wNHxdeIZkdcrhvnBu_dGFFgc_eV1XxqisfpCwm-4SNWXu5_tuCR5AV2P1rM8lA5uREikTthl8TP4tHUVj_R-biOs6ZtNHSZjP1vbqaiENLWXzj0gFZ9xabovJeFUMyH1p1RL7oTCfa1ttSf5to5nDHVYzp3wiLwPp3VDkPiu_ZmJ0j7-O00MIhPzaBFP1tkv_yqbIQYxcOLnA"/>
+</div>
+<div class="rounded-xl overflow-hidden relative group">
+<img alt="Bar" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" data-alt="Barista preparing a cocktail in the bar area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-eownND9KfR2EWIMdCUBiWj_gULv6jscuhsVoG1F0NsTp5YnBMlZWLwGnfqOY8vzJtgdgYEZ7LMgR-bMCtJ-ProJ3U78MElH-Cyu3_z_LcEyj9o98hlSdGX_745KzgSSA1c4U4BCcsahrA257xkobREVi5bjH_1hWsNAcxM1pBzjDRFJjqvpe_RiNBDbB5auQRTH9zBmvkKTGLw3aRzrlqoz4HXOgOTLDc1IiUUg0AenHkaLkXZ-9cVE7_IpnJtvueGD1SUlP3QE"/>
+</div>
+<div class="col-span-2 rounded-xl overflow-hidden relative group">
+<img alt="Patio" class="w-full h-full object-cover transition duration-700 group-hover:scale-105" data-alt="Outdoor patio area with string lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACv7GiM9mvqvzrhWJneXJGVd-JwOMe0ZXyBmFkZi4NuTJmGz-f_din5wdLtve3rDPhybKOeh9rnCptEJauqKHkMySy0UeFKc-BBYgnnRmYya8uWZiMtvoRekcCo0a5KkYoxfyKGza3JpuGQHMMqTHm8hlEOZwKXQlUAXvelMWKSBbs1wtYhQG0JHpZ2xj8D_ydo-VNu-oJvZfS9TJahA3Vs9DoHDp8VFZ3Z4gsgc063vLveNOpfP_QA_JM661XdBGsCnJQIFqgM4M"/>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-background-light dark:bg-background-dark/50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="bg-background-dark p-8 rounded-2xl border border-primary/10 flex flex-col">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-300 italic mb-6">"The Cacio e Pepe was exactly how I remember it from my childhood in Rome. Authentic, elegant, and soulful."</p>
+<div class="mt-auto">
+<p class="text-white font-bold">Marco Rossi</p>
+<p class="text-primary text-sm uppercase tracking-tighter">Food Critic</p>
+</div>
+</div>
+<div class="bg-background-dark p-8 rounded-2xl border border-primary/10 flex flex-col">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-300 italic mb-6">"An incredible atmosphere. The warm wood and fireplace create the perfect setting for a long, late dinner."</p>
+<div class="mt-auto">
+<p class="text-white font-bold">Elena Thorne</p>
+<p class="text-primary text-sm uppercase tracking-tighter">Travel Journal</p>
+</div>
+</div>
+<div class="bg-background-dark p-8 rounded-2xl border border-primary/10 flex flex-col">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-300 italic mb-6">"Exceptional service. They treat you like family from the moment you walk in. Truly Roman hospitality."</p>
+<div class="mt-auto">
+<p class="text-white font-bold">Julian Vane</p>
+<p class="text-primary text-sm uppercase tracking-tighter">Loyal Patron</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6">
+<div class="max-w-4xl mx-auto bg-primary rounded-3xl overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary mix-blend-multiply opacity-20"></div>
+<div class="relative z-10 p-12 text-center flex flex-col items-center">
+<h2 class="text-3xl md:text-4xl font-black text-white mb-4">Join the Circle</h2>
+<p class="text-white/90 text-lg mb-8 max-w-xl">
+                        Become a member of our inner circle for priority reservations, exclusive recipes, and invitations to private tasting events.
+                    </p>
+<form class="flex flex-col sm:flex-row gap-4 w-full max-w-lg">
+<input class="flex-1 bg-white/20 border-white/30 text-white placeholder-white/70 rounded-xl px-6 py-4 focus:ring-2 focus:ring-white border-none outline-none" placeholder="Your email address" type="email"/>
+<button class="bg-white text-primary font-black px-8 py-4 rounded-xl hover:bg-slate-100 transition-colors uppercase tracking-widest text-sm">
+                            Join Now
+                        </button>
+</form>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 md:px-20 bg-background-dark" id="reservations">
+<div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16">
+<div>
+<h3 class="text-4xl font-bold text-white mb-6">Reserve Your Table</h3>
+<p class="text-slate-400 mb-8 font-light">
+                        Experience the art of Roman dining. We recommend booking at least 48 hours in advance for weekend dinners.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-slate-300">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span>12 Via della Conciliazione, Rome, IT</span>
+</div>
+<div class="flex items-center gap-4 text-slate-300">
+<span class="material-symbols-outlined text-primary">call</span>
+<span>+39 06 123 4567</span>
+</div>
+<div class="flex items-center gap-4 text-slate-300">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<span>Mon-Sun: 12:00 PM - 11:00 PM</span>
+</div>
+</div>
+<div class="mt-8 h-48 rounded-xl overflow-hidden border border-primary/20">
+<div class="w-full h-full bg-slate-800 flex items-center justify-center text-slate-500" data-location="Rome, Italy" style="">
+<span class="material-symbols-outlined text-4xl mb-2">map</span>
+<span class="ml-2 font-bold">Interactive Map</span>
+</div>
+</div>
+</div>
+<div class="bg-primary/5 p-8 rounded-2xl border border-primary/20">
+<div class="grid grid-cols-1 gap-6">
+<div>
+<label class="block text-slate-300 text-sm font-bold mb-2">Guest Name</label>
+<input class="w-full bg-background-dark border border-primary/20 rounded-lg px-4 py-3 text-white focus:ring-1 focus:ring-primary outline-none" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block text-slate-300 text-sm font-bold mb-2">Date</label>
+<input class="w-full bg-background-dark border border-primary/20 rounded-lg px-4 py-3 text-white focus:ring-1 focus:ring-primary outline-none" type="date"/>
+</div>
+<div>
+<label class="block text-slate-300 text-sm font-bold mb-2">Time</label>
+<select class="w-full bg-background-dark border border-primary/20 rounded-lg px-4 py-3 text-white focus:ring-1 focus:ring-primary outline-none">
+<option>7:00 PM</option>
+<option>8:00 PM</option>
+<option>9:00 PM</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-slate-300 text-sm font-bold mb-2">Party Size</label>
+<select class="w-full bg-background-dark border border-primary/20 rounded-lg px-4 py-3 text-white focus:ring-1 focus:ring-primary outline-none">
+<option>2 Guests</option>
+<option>4 Guests</option>
+<option>6+ Guests</option>
+</select>
+</div>
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl mt-4 hover:bg-primary/90 transition-all">
+                            Confirm Reservation
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-background-dark border-t border-primary/20 py-20 px-6 md:px-20">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="max-w-sm">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+<h2 class="text-white text-xl font-bold tracking-tight">Casa di Roma</h2>
+</div>
+<p class="text-slate-400 font-light mb-8">
+                        The essence of Italian tradition, served with love in the heart of Rome since 1954.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-primary/20 flex items-center justify-center text-slate-300 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-primary/20 flex items-center justify-center text-slate-300 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-primary/20 flex items-center justify-center text-slate-300 hover:bg-primary hover:text-white transition-all" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-16">
+<div>
+<h5 class="text-white font-bold mb-6">Explore</h5>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Private Events</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Gift Cards</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Press</h5>
+<ul class="space-y-4 text-slate-400 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">In the News</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Media Kit</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Awards</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-primary/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500 uppercase tracking-widest">
+<p>© 2024 Casa di Roma. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
