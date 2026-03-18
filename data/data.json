@@ -1,0 +1,613 @@
+[
+  {
+    "category": "Antipasti",
+    "categoryId": "antipasti",
+    "description": "Starters & small plates",
+    "items": [
+      {
+        "id": "anti-1",
+        "name": "Bruschetta Romana",
+        "ingredients": [
+          "Sourdough",
+          "Heirloom Tomatoes",
+          "Garlic",
+          "Basil",
+          "Extra Virgin Olive Oil"
+        ],
+        "description": "Toasted sourdough with heirloom tomatoes and hand-torn basil.",
+        "price": 12,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuA9BWvusY3Rn-p9RLoL4RozoO1UTUg235Nt04OU8glIHcL0bPB78DGELhIaqt6QGGWOQBrb8aXOL2K5YBF48LqxhiTlhFupzs1OnRr_jYNxHR6GJKwmtZt_C7l8TLjH-o1Hc-SpNjrd1NH4m7raTetiSbnUEo_k2R0p1IbIRCtKnZopWxQZhrxPj2HmLzzCHpNGGVIilZzySu_AxmPgP2K5SVri5qNLj-YSoTnNI4UzfXOauBT7T7D7ryf3EveZKwZOXr02SYHMkFk",
+        "tags": [
+          "Vegetarian",
+          "Signature"
+        ],
+        "slug": "bruschetta-romana"
+      },
+      {
+        "id": "anti-2",
+        "name": "Carpaccio di Manzo",
+        "ingredients": [
+          "Raw Beef Tenderloin",
+          "Arugula",
+          "Parmesan",
+          "Lemon",
+          "Olive Oil"
+        ],
+        "description": "Thinly sliced raw beef tenderloin, served with arugula, shaved parmesan, and lemon.",
+        "price": 18,
+        "image": "https://plus.unsplash.com/premium_photo-1726876959478-7ac172b36fb1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8QmVlZiUyMGNhcnBhY2Npb3xlbnwwfDJ8fHwxNzczODQ2MDI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Gluten-Free"
+        ],
+        "slug": "carpaccio-di-manzo"
+      },
+      {
+        "id": "anti-3",
+        "name": "Caprese di Bufala",
+        "ingredients": [
+          "Buffalo Mozzarella",
+          "Heirloom Tomatoes",
+          "Basil",
+          "Balsamic Glaze"
+        ],
+        "description": "Fresh buffalo mozzarella, heirloom tomatoes, and basil, drizzled with balsamic glaze.",
+        "price": 15,
+        "image": "https://images.unsplash.com/photo-1650072387363-3c957ac79f0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8Q2FwcmVzZSUyMHNhbGFkfGVufDB8Mnx8fDE3NzM4NDYwMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Vegetarian",
+          "Gluten-Free"
+        ],
+        "slug": "caprese-di-bufala"
+      },
+      {
+        "id": "anti-4",
+        "name": "Fritto Misto",
+        "ingredients": [
+          "Calamari",
+          "Shrimp",
+          "Zucchini",
+          "Lemon",
+          "Tartar Sauce"
+        ],
+        "description": "Lightly battered and fried calamari, shrimp, and seasonal vegetables, with lemon aioli.",
+        "price": 20,
+        "image": "https://plus.unsplash.com/premium_photo-1732753629933-66440d338da4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8RnJpZWQlMjBjYWxhbWFyaSUyMHNlYWZvb2R8ZW58MHwyfHx8MTc3Mzg0NjAzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "fritto-misto"
+      },
+      {
+        "id": "anti-5",
+        "name": "Arancini Siciliani",
+        "ingredients": [
+          "Arborio Rice",
+          "Saffron",
+          "Mozzarella",
+          "Peas",
+          "Ragù"
+        ],
+        "description": "Crispy fried saffron rice balls stuffed with meat ragù and melted mozzarella.",
+        "price": 14,
+        "image": "https://images.unsplash.com/photo-1645453014906-7f2874408d8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8QXJhbmNpbmklMjBmcmllZCUyMHJpY2UlMjBiYWxsc3xlbnwwfDJ8fHwxNzczODQ2MDMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Chef's Favorite"
+        ],
+        "slug": "arancini-siciliani"
+      }
+    ]
+  },
+  {
+    "category": "Primi",
+    "categoryId": "primi",
+    "description": "Handmade pasta & traditional risottos",
+    "items": [
+      {
+        "id": "primi-1",
+        "name": "Tonnarelli Cacio e Pepe",
+        "ingredients": [
+          "Tonarelli Pasta",
+          "Pecorino Romano",
+          "Black Pepper"
+        ],
+        "description": "Hand-rolled pasta with aged pecorino romano and cracked black pepper.",
+        "price": 18,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBeOHGicUaHTniE_mT-KXJXc34eam3gdZI-eJFkYDKexqupBlgB9SH_2ExUqjTCEg8G7Bwi4ZO8IXlUZ1YXb_c2VjtHsRcjzMrW7gpRwOJ4C93yjOyRrxM2jkZCmit0nVrz8XVUMVnaSUfhCLhQFzI-xQ-ndeE02yIcGOcua57m0IAKOroigR_BNo8O5tAWPKgnzKy2clYYlyRhuN6RDX9hL752TPa_vKxuntBB26xwE3vmZE5_Sq9tNXPhebwnN1neoEPiE3c3g4k",
+        "tags": [
+          "Chef's Favorite",
+          "Signature"
+        ],
+        "slug": "tonnarelli-cacio-e-pepe"
+      },
+      {
+        "id": "primi-2",
+        "name": "Carbonara Authentica",
+        "ingredients": [
+          "Spaghetti",
+          "Guanciale",
+          "Egg Yolk",
+          "Parmigiano Reggiano",
+          "Pecorino"
+        ],
+        "description": "Spaghetti served with crispy guanciale, egg yolk, and a blend of Parmigiano Reggiano and Pecorino.",
+        "price": 21,
+        "image": "https://plus.unsplash.com/premium_photo-1670534332671-354f926f548d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8Q2FyYm9uYXJhJTIwcGFzdGF8ZW58MHwyfHx8MTc3Mzg0NjAzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Signature"
+        ],
+        "slug": "carbonara-authentica"
+      },
+      {
+        "id": "primi-3",
+        "name": "Rigatoni all'Amatriciana",
+        "ingredients": [
+          "Rigatoni",
+          "Tomato Sauce",
+          "Guanciale",
+          "Chili",
+          "Pecorino Romano"
+        ],
+        "description": "Rigatoni in a rich tomato sauce with guanciale, spicy chili, and finished with Pecorino Romano.",
+        "price": 20,
+        "image": "https://loremflickr.com/500/500/pasta,tomato,bacon/all",
+        "tags": [],
+        "slug": "rigatoni-allamatriciana"
+      },
+      {
+        "id": "primi-4",
+        "name": "Lasagna Verde al Forno",
+        "ingredients": [
+          "Spinach PastaLayers",
+          "Bolognese Ragù",
+          "Béchamel",
+          "Mozzarella",
+          "Parmesan"
+        ],
+        "description": "Spinach-infused pasta layers, slow-cooked Bolognese ragù, silky béchamel, and melted mozzarella.",
+        "price": 22,
+        "image": "https://images.unsplash.com/photo-1773632996592-e150b9ed5059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8TGFzYWduYSUyMHNsaWNlfGVufDB8Mnx8fDE3NzM4NDYwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "lasagna-verde-al-forno"
+      },
+      {
+        "id": "primi-5",
+        "name": "Pappardelle al Cinghiale",
+        "ingredients": [
+          "Pappardelle Pasta",
+          "Wild Boar Ragù",
+          "Red Wine",
+          "Juniper Berries"
+        ],
+        "description": "Wide ribbon pasta accompanied by an incredible, slow-braised wild boar sauce.",
+        "price": 24,
+        "image": "https://plus.unsplash.com/premium_photo-1756215852780-c0e31725ef9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8UGFwcGFyZGVsbGUlMjBtZWF0JTIwc2F1Y2V8ZW58MHwyfHx8MTc3Mzg0NjAzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Signature"
+        ],
+        "slug": "pappardelle-al-cinghiale"
+      }
+    ]
+  },
+  {
+    "category": "Secondi",
+    "categoryId": "secondi",
+    "description": "Exquisite main courses of meat and seafood",
+    "items": [
+      {
+        "id": "sec-1",
+        "name": "Saltimbocca alla Romana",
+        "ingredients": [
+          "Veal Escalopes",
+          "Prosciutto",
+          "Sage",
+          "White Wine"
+        ],
+        "description": "Veal medallions wrapped in prosciutto di Parma and garden sage.",
+        "price": 28,
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuByWQd7fMChoWD4Vyt9gFLJrrm8lW65B08bGCvqJJ7fIFvjk-EQXdmFiKme9obn15gw9XFh_apwQ07bsn4CZ7Eksl79OK2L_UNWZ9DkqKdE1lCLgBjh5aIsQx88SI050Ez7qN15sMp8EOz-laMI0S8i6mrStuqtkJHo9ECi_DNQPpMQU1aaQfKIf_Z4rns4fSv1v2RPo2rVGJGJ6XuEDwJzInjTEkn-uCA1cviPK4_tiRE_TH3hLD7a2VX2CxLrm53qKNNvlz1ygtU",
+        "tags": [
+          "Signature"
+        ],
+        "slug": "saltimbocca-alla-romana"
+      },
+      {
+        "id": "sec-2",
+        "name": "Ossobuco alla Milanese",
+        "ingredients": [
+          "Veal Shank",
+          "Saffron Risotto",
+          "Gremolata"
+        ],
+        "description": "Braised veal shank served over a rich saffron risotto, topped with fresh gremolata.",
+        "price": 34,
+        "image": "https://plus.unsplash.com/premium_photo-1756215852780-c0e31725ef9e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8T3Nzb2J1Y28lMjBtZWF0fGVufDB8Mnx8fDE3NzM4NDYwMzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Chef's Favorite"
+        ],
+        "slug": "ossobuco-alla-milanese"
+      },
+      {
+        "id": "sec-3",
+        "name": "Branzino al Forno",
+        "ingredients": [
+          "Sea Bass",
+          "Lemon",
+          "Rosemary",
+          "Garlic",
+          "Roasted Potatoes"
+        ],
+        "description": "Whole roasted European sea bass infused with lemon and herbs, accompanied by potatoes.",
+        "price": 32,
+        "image": "https://images.unsplash.com/photo-1752031672567-5bbe3123aaa8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8Um9hc3RlZCUyMHNlYSUyMGJhc3MlMjBmaXNofGVufDB8Mnx8fDE3NzM4NDYwMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Gluten-Free"
+        ],
+        "slug": "branzino-al-forno"
+      },
+      {
+        "id": "sec-4",
+        "name": "Bistecca alla Fiorentina",
+        "ingredients": [
+          "T-Bone Steak",
+          "Olive Oil",
+          "Rosemary",
+          "Sea Salt"
+        ],
+        "description": "Grilled thick-cut T-bone steak prepared in the traditional Florentine style.",
+        "price": 65,
+        "image": "https://loremflickr.com/500/500/beef,steak/all",
+        "tags": [
+          "Signature"
+        ],
+        "slug": "bistecca-alla-fiorentina"
+      },
+      {
+        "id": "sec-5",
+        "name": "Pollo alla Cacciatora",
+        "ingredients": [
+          "Chicken",
+          "Tomatoes",
+          "Onions",
+          "Bell Peppers",
+          "White Wine"
+        ],
+        "description": "Classic 'hunter-style' chicken braised with tomatoes, onions, and bell peppers.",
+        "price": 24,
+        "image": "https://images.unsplash.com/photo-1708782344071-35ed44b849a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8Q2hpY2tlbiUyMGNhY2NpYXRvcmElMjBzdGV3fGVufDB8Mnx8fDE3NzM4NDYwNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "pollo-alla-cacciatora"
+      }
+    ]
+  },
+  {
+    "category": "Pizza",
+    "categoryId": "pizza",
+    "description": "Wood-fired perfection with 48-hour fermented dough",
+    "items": [
+      {
+        "id": "piz-1",
+        "name": "Margherita D.O.P.",
+        "ingredients": [
+          "San Marzano Tomatoes",
+          "Buffalo Mozzarella",
+          "Basil",
+          "Olive Oil"
+        ],
+        "description": "San Marzano tomatoes, buffalo mozzarella from Campania, fresh basil, and extra virgin olive oil.",
+        "price": 16,
+        "image": "https://plus.unsplash.com/premium_photo-1723532539240-f94f7e14f686?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8UGl6emElMjBtYXJnaGVyaXRhfGVufDB8Mnx8fDE3NzM4NDYwNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Vegetarian"
+        ],
+        "slug": "margherita-dop"
+      },
+      {
+        "id": "piz-2",
+        "name": "Diavola Moderna",
+        "ingredients": [
+          "Spicy Ventricina Salami",
+          "Nduja",
+          "Mozzarella",
+          "Spicy Honey"
+        ],
+        "description": "Spicy Ventricina salami, nduja, mozzarella, and a drizzle of organic spicy honey.",
+        "price": 19,
+        "image": "https://plus.unsplash.com/premium_photo-1733259709671-9dbf22bf02cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8UGVwcGVyb25pJTIwcGl6emElMjBzcGljeXxlbnwwfDJ8fHwxNzczODQ2MDQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Spicy"
+        ],
+        "slug": "diavola-moderna"
+      },
+      {
+        "id": "piz-3",
+        "name": "Quattro Formaggi",
+        "ingredients": [
+          "Mozzarella",
+          "Gorgonzola",
+          "Fontina",
+          "Parmigiano"
+        ],
+        "description": "A rich blend of mozzarella, gorgonzola, fontina, and parmigiano on a white base.",
+        "price": 18,
+        "image": "https://plus.unsplash.com/premium_photo-1733259709671-9dbf22bf02cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8Q2hlZXNlJTIwcGl6emF8ZW58MHwyfHx8MTc3Mzg0NjA0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Vegetarian"
+        ],
+        "slug": "quattro-formaggi"
+      },
+      {
+        "id": "piz-4",
+        "name": "Capricciosa",
+        "ingredients": [
+          "Tomato Sauce",
+          "Mozzarella",
+          "Prosciutto Cotto",
+          "Artichokes",
+          "Mushrooms",
+          "Black Olives"
+        ],
+        "description": "Classic combo of prosciutto cotto, artichokes, mushrooms, and olives over a tomato and mozzarella base.",
+        "price": 20,
+        "image": "https://plus.unsplash.com/premium_photo-1733259709671-9dbf22bf02cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8UGl6emElMjBjYXByaWNjaW9zYXxlbnwwfDJ8fHwxNzczODQ2MDQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "capricciosa"
+      },
+      {
+        "id": "piz-5",
+        "name": "Prosciutto e Rucola",
+        "ingredients": [
+          "Mozzarella",
+          "Cherry Tomatoes",
+          "Prosciutto di Parma",
+          "Arugula",
+          "Shaved Parmesan"
+        ],
+        "description": "Freshly baked base topped with Prosciutto di Parma, peppery arugula, and parmesan shavings.",
+        "price": 21,
+        "image": "https://plus.unsplash.com/premium_photo-1733259709671-9dbf22bf02cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8UGl6emElMjBwcm9zY2l1dHRvJTIwYXJ1Z3VsYXxlbnwwfDJ8fHwxNzczODQ2MDQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Signature"
+        ],
+        "slug": "prosciutto-e-rucola"
+      }
+    ]
+  },
+  {
+    "category": "Dolci",
+    "categoryId": "dolci",
+    "description": "Classic Italian desserts to finish your meal",
+    "items": [
+      {
+        "id": "dol-1",
+        "name": "Tiramisù Classico",
+        "ingredients": [
+          "Mascarpone",
+          "Espresso",
+          "Savoiardi",
+          "Cocoa Powder"
+        ],
+        "description": "Layers of espresso-soaked ladyfingers and rich mascarpone cream, dusted with cocoa.",
+        "price": 10,
+        "image": "https://plus.unsplash.com/premium_photo-1770580938308-50a26166fa4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8VGlyYW1pc3UlMjBkZXNzZXJ0fGVufDB8Mnx8fDE3NzM4NDYwNDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Signature"
+        ],
+        "slug": "tiramis-classico"
+      },
+      {
+        "id": "dol-2",
+        "name": "Panna Cotta al Cioccolato",
+        "ingredients": [
+          "Cream",
+          "Vanilla",
+          "Dark Chocolate",
+          "Raspberries"
+        ],
+        "description": "Silky smooth vanilla cream dessert topped with a rich dark chocolate drizzle and raspberries.",
+        "price": 9,
+        "image": "https://images.unsplash.com/photo-1602563388144-9a37442e6e42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8UGFubmElMjBjb3R0YSUyMGRlc3NlcnR8ZW58MHwyfHx8MTc3Mzg0NjA0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Gluten-Free"
+        ],
+        "slug": "panna-cotta-al-cioccolato"
+      },
+      {
+        "id": "dol-3",
+        "name": "Cannoli Siciliani",
+        "ingredients": [
+          "Pastry Shells",
+          "Sweet Ricotta",
+          "Chocolate Chips",
+          "Pistachios"
+        ],
+        "description": "Crispy pastry tubes filled with a sweet, creamy ricotta and chocolate chip filling.",
+        "price": 9,
+        "image": "https://images.unsplash.com/photo-1649974139783-f3c135f680ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8Q2Fubm9saSUyMGRlc3NlcnR8ZW58MHwyfHx8MTc3Mzg0NjA1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "cannoli-siciliani"
+      },
+      {
+        "id": "dol-4",
+        "name": "Gelato Artigianale",
+        "ingredients": [
+          "Milk",
+          "Cream",
+          "Assorted Flavors"
+        ],
+        "description": "Your choice of three scoops of our house-made authentic Italian gelato.",
+        "price": 8,
+        "image": "https://plus.unsplash.com/premium_photo-1661288452010-951ca57991fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8SXRhbGlhbiUyMEdlbGF0byUyMGljZSUyMGNyZWFtfGVufDB8Mnx8fDE3NzM4NDYwNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Vegetarian"
+        ],
+        "slug": "gelato-artigianale"
+      },
+      {
+        "id": "dol-5",
+        "name": "Torta della Nonna",
+        "ingredients": [
+          "Shortcrust Pastry",
+          "Lemon Custard",
+          "Pine Nuts"
+        ],
+        "description": "Traditional Tuscan sweet tart filled with lemon custard and generously topped with pine nuts.",
+        "price": 11,
+        "image": "https://plus.unsplash.com/premium_photo-1770404709362-e4251397930c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8TGVtb24lMjB0YXJ0JTIwZGVzc2VydHxlbnwwfDJ8fHwxNzczODQ2MDUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "torta-della-nonna"
+      }
+    ]
+  },
+  {
+    "category": "Wines",
+    "categoryId": "wines",
+    "description": "Vini Pregiati",
+    "items": [
+      {
+        "id": "win-1",
+        "name": "Brunello di Montalcino",
+        "ingredients": [
+          "Sangiovese Grapes"
+        ],
+        "description": "Tuscany, 2017. A full-bodied red with notes of dark fruit, leather, and oak.",
+        "price": 110,
+        "image": "https://plus.unsplash.com/premium_photo-1682065727827-9f3c8bbbbd0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8d2luZSUyMGJvdHRsZSUyMGdsYXNzfGVufDB8Mnx8fDE3NzM4NDYwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Bottle"
+        ],
+        "slug": "brunello-di-montalcino"
+      },
+      {
+        "id": "win-2",
+        "name": "Pinot Grigio delle Venezie",
+        "ingredients": [
+          "Pinot Grigio Grapes"
+        ],
+        "description": "Veneto, 2021. Crisp, dry, and refreshing white with hints of green apple.",
+        "price": 42,
+        "image": "https://plus.unsplash.com/premium_photo-1682065727827-9f3c8bbbbd0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8d2luZSUyMGJvdHRsZSUyMGdsYXNzfGVufDB8Mnx8fDE3NzM4NDYwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Glass/Bottle"
+        ],
+        "slug": "pinot-grigio-delle-venezie"
+      },
+      {
+        "id": "win-3",
+        "name": "Chianti Classico Riserva",
+        "ingredients": [
+          "Sangiovese Blend"
+        ],
+        "description": "Tuscany, 2018. Earthy and balanced, an excellent pairing for red meat and pasta.",
+        "price": 65,
+        "image": "https://plus.unsplash.com/premium_photo-1682065727827-9f3c8bbbbd0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8d2luZSUyMGJvdHRsZSUyMGdsYXNzfGVufDB8Mnx8fDE3NzM4NDYwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Bottle"
+        ],
+        "slug": "chianti-classico-riserva"
+      },
+      {
+        "id": "win-4",
+        "name": "Barolo D.O.C.G.",
+        "ingredients": [
+          "Nebbiolo Grapes"
+        ],
+        "description": "Piedmont, 2016. Often called the 'King of Wines', intense and complex structure.",
+        "price": 140,
+        "image": "https://plus.unsplash.com/premium_photo-1682065727827-9f3c8bbbbd0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8d2luZSUyMGJvdHRsZSUyMGdsYXNzfGVufDB8Mnx8fDE3NzM4NDYwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Bottle"
+        ],
+        "slug": "barolo-docg"
+      },
+      {
+        "id": "win-5",
+        "name": "Prosecco Superiore",
+        "ingredients": [
+          "Glera Grapes"
+        ],
+        "description": "Valdobbiadene, NV. Bright, energetic sparkling wine with floral aromas.",
+        "price": 38,
+        "image": "https://plus.unsplash.com/premium_photo-1682065727827-9f3c8bbbbd0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8d2luZSUyMGJvdHRsZSUyMGdsYXNzfGVufDB8Mnx8fDE3NzM4NDYwNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [
+          "Glass/Bottle"
+        ],
+        "slug": "prosecco-superiore"
+      }
+    ]
+  },
+  {
+    "category": "Cocktails",
+    "categoryId": "cocktails",
+    "description": "Cocktails d'Autore",
+    "items": [
+      {
+        "id": "ck-1",
+        "name": "Negroni Sbagliato",
+        "ingredients": [
+          "Campari",
+          "Vermouth Rosso",
+          "Prosecco"
+        ],
+        "description": "A delightful mistake replacing gin with prosecco in a classic Negroni.",
+        "price": 14,
+        "image": "https://plus.unsplash.com/premium_photo-1661335386156-6667033e1045?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8TmVncm9uaSUyMFNiYWdsaWF0byUyMGNvY2t0YWlsfGVufDB8Mnx8fDE3NzM4NDYwNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "negroni-sbagliato"
+      },
+      {
+        "id": "ck-2",
+        "name": "Aperol Spritz Classico",
+        "ingredients": [
+          "Aperol",
+          "Prosecco",
+          "Soda",
+          "Orange"
+        ],
+        "description": "The quintessential Italian aperitivo. Light, bittersweet, and bubbly.",
+        "price": 12,
+        "image": "",
+        "tags": [],
+        "slug": "aperol-spritz-classico"
+      },
+      {
+        "id": "ck-3",
+        "name": "Bellini",
+        "ingredients": [
+          "Prosecco",
+          "White Peach Purée"
+        ],
+        "description": "Originating from Harry's Bar in Venice, refreshing and slightly sweet.",
+        "price": 13,
+        "image": "https://plus.unsplash.com/premium_photo-1661335386156-6667033e1045?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8QmVsbGluaSUyMGNvY2t0YWlsfGVufDB8Mnx8fDE3NzM4NDYwNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "bellini"
+      },
+      {
+        "id": "ck-4",
+        "name": "Espresso Martini",
+        "ingredients": [
+          "Vodka",
+          "Espresso",
+          "Coffee Liqueur"
+        ],
+        "description": "A sophisticated caffeinated cocktail using fresh Italian espresso.",
+        "price": 15,
+        "image": "https://plus.unsplash.com/premium_photo-1661335386156-6667033e1045?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8RXNwcmVzc28lMjBNYXJ0aW5pJTIwY29ja3RhaWx8ZW58MHwyfHx8MTc3Mzg0NjA1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+        "tags": [],
+        "slug": "espresso-martini"
+      },
+      {
+        "id": "ck-5",
+        "name": "Amaretto Sour",
+        "ingredients": [
+          "Amaretto",
+          "Lemon Juice",
+          "Egg White"
+        ],
+        "description": "A perfect balance of sweet almond liqueur and tart citrus with a silky finish.",
+        "price": 14,
+        "image": "",
+        "tags": [],
+        "slug": "amaretto-sour"
+      }
+    ]
+  }
+]

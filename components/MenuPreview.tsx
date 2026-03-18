@@ -1,4 +1,5 @@
 import { menuItems } from "@/lib/data";
+import Link from "next/link";
 
 export default function MenuPreview() {
   return (
@@ -10,14 +11,14 @@ export default function MenuPreview() {
             <h3 className="text-4xl font-bold text-white">Signature Dishes</h3>
           </div>
           <div className="flex gap-8 mt-6 md:mt-0 overflow-x-auto">
-            <button className="text-primary border-b-2 border-primary pb-2 font-bold whitespace-nowrap">Antipasti</button>
-            <button className="text-slate-400 hover:text-white transition-colors pb-2 font-bold whitespace-nowrap">Primi</button>
-            <button className="text-slate-400 hover:text-white transition-colors pb-2 font-bold whitespace-nowrap">Secondi</button>
+            <Link href="/menu#antipasti" className="text-primary border-b-2 border-primary pb-2 font-bold whitespace-nowrap">Antipasti</Link>
+            <Link href="/menu#primi" className="text-slate-400 hover:text-white transition-colors pb-2 font-bold whitespace-nowrap">Primi</Link>
+            <Link href="/menu#secondi" className="text-slate-400 hover:text-white transition-colors pb-2 font-bold whitespace-nowrap">Secondi</Link>
           </div>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {menuItems.map((item) => (
-            <div key={item.id} className="group cursor-pointer">
+            <Link href={`/menu#${item.slug}`} key={item.id} className="group cursor-pointer block">
               <div className="overflow-hidden rounded-xl mb-4 aspect-[4/3] relative">
                 <img 
                   alt={item.name} 
@@ -25,9 +26,9 @@ export default function MenuPreview() {
                   src={item.image}
                 />
               </div>
-              <h4 className="text-white text-xl font-bold mb-1">{item.name}</h4>
+              <h4 className="text-white text-xl font-bold mb-1 group-hover:text-primary transition-colors">{item.name}</h4>
               <p className="text-slate-400 text-sm font-light">{item.description}</p>
-            </div>
+            </Link>
           ))}
         </div>
       </div>
