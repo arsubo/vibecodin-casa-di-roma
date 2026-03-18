@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c75605",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#23170f",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Casa di Roma - Authentic Italian Dining</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-primary/20 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md px-4 md:px-10 py-3">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">restaurant</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight uppercase">Casa di Roma</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-center max-w-md mx-8">
+<label class="relative w-full">
+<span class="absolute inset-y-0 left-0 flex items-center pl-3 text-primary/60">
+<span class="material-symbols-outlined">search</span>
+</span>
+<input class="w-full h-10 pl-10 pr-4 rounded-full border-none bg-primary/10 dark:bg-primary/5 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary placeholder:text-slate-500 dark:placeholder:text-slate-400 text-sm" placeholder="Find a dish..." type="text"/>
+</label>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 dark:bg-primary/20 text-primary hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<div class="h-10 w-10 rounded-full border-2 border-primary/30 overflow-hidden">
+<img class="h-full w-full object-cover" data-alt="User profile circular avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWjd4BHhP0kbYg-YNmadvCTVUK35GjMJsm2wPNyGeYOW4lXw2CokjiQYTIIE85ZI9h5qaPnXtd9Leq-p7LY4cCsdggpbYlk2gMQCqf9zVH4K9TSpYk1-kC5RCoQFPtliDF7PyRd2g7DBx2duwstzbZ4aNzIBuIIAF7ypYkjLCcbYdO-_Az_Aur0q9c9PxEAyl0_xPL_sM3OXMS39twRORNjDBFY-YVFlWVMBC4Hf2aUzSKFbu3TjcuZxTdF8cV90msEUlOsrhos3U"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 py-6">
+<!-- Hero Section -->
+<div class="relative rounded-xl overflow-hidden mb-8 h-64 md:h-80 group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Dimly lit elegant Italian restaurant interior with warm lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCt5Ihrd35fAvaUrE-nWdfzKlX0fOYI3Gs8jTffIEw4yImFnbNv96o5NjuXao6tAyOwPuFX6dRxtThlzCQSQMVrcYjkMn23LkZbCFVb-6OlIhD0_EvpXXf3qDTxIrve-jKujM7JEiBUdSaUrV8_SKNCztwEtFgNsuGCU3l5bUhBvy_7pDNS1yx2-9zQ4MIVVfZ--dmKAR_MeJDUNED8m7eyKz8cmPcZZBhPWRImNEQkQV1pOVZIxulyuTcn97qIv02qHuYDZZ6YPm8");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 md:p-10">
+<span class="inline-block px-3 py-1 rounded bg-primary text-white text-xs font-bold uppercase tracking-widest mb-3">Est. 1984</span>
+<h1 class="text-white text-4xl md:text-5xl font-bold leading-tight mb-2">L'Arte della Cucina</h1>
+<p class="text-slate-200 text-lg max-w-xl font-light italic">Experience the timeless soul of Rome through our carefully curated seasonal menu.</p>
+</div>
+</div>
+<!-- Sticky Category Navigation -->
+<nav class="sticky top-[65px] z-40 -mx-4 px-4 py-4 bg-background-light dark:bg-background-dark overflow-x-auto no-scrollbar border-b border-primary/10">
+<div class="flex items-center gap-2 min-w-max">
+<a class="px-5 py-2 rounded-full text-sm font-semibold transition-all bg-primary text-white shadow-lg shadow-primary/20" href="#antipasti">Antipasti</a>
+<a class="px-5 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 dark:text-slate-400 hover:bg-primary/10 hover:text-primary" href="#primi">Primi</a>
+<a class="px-5 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 dark:text-slate-400 hover:bg-primary/10 hover:text-primary" href="#secondi">Secondi</a>
+<a class="px-5 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 dark:text-slate-400 hover:bg-primary/10 hover:text-primary" href="#pizza">Pizza</a>
+<a class="px-5 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 dark:text-slate-400 hover:bg-primary/10 hover:text-primary" href="#dolci">Dolci</a>
+<a class="px-5 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 dark:text-slate-400 hover:bg-primary/10 hover:text-primary" href="#wines">Wines</a>
+<a class="px-5 py-2 rounded-full text-sm font-semibold transition-all text-slate-600 dark:text-slate-400 hover:bg-primary/10 hover:text-primary" href="#cocktails">Cocktails</a>
+</div>
+</nav>
+<!-- Menu Content -->
+<div class="space-y-16 py-10">
+<!-- Category: Primi -->
+<section class="scroll-mt-32" id="primi">
+<div class="flex items-center justify-between mb-8 border-l-4 border-primary pl-4">
+<div>
+<h2 class="text-3xl font-bold text-slate-900 dark:text-slate-100">Primi Piatti</h2>
+<p class="text-primary font-medium italic">Handmade pasta &amp; traditional risottos</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+<!-- Menu Item -->
+<div class="flex flex-col sm:flex-row gap-4 group">
+<div class="w-full sm:w-24 h-24 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="h-full w-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Spaghetti with black pepper and pecorino cheese" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYxt13_Z6K4E4lsBRL1ElUYAiXk2iV-R1b9-by7WOGKffIgUy75UYcei67TKKv4pDN5V4ZokA0C64MvkvjNWfJFGpw6d9n5d2HRVylt5-XyfWQKWJVPjhJtvnnQ1YFxfetcch3QxeyZG37407mhbnC1N69x06feY1od7OHaZ8zAlOycna-ZHxUdqj9qTLHUAzsklc4P2GfT00TBjcfgz0XtNSB7mcwnt2r5wvHt42fgMVni5UKiORCVIIVbRKbvZRWGIFrU_mhR6Y"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary transition-colors">Cacio e Pepe</h3>
+<span class="text-primary font-bold">€18</span>
+</div>
+<div class="flex gap-2 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-primary/20 text-primary uppercase">Chef's Favorite</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Tonarelli pasta with cracked black pepper and aged Pecorino Romano cheese. The quintessential Roman comfort dish.</p>
+</div>
+</div>
+<!-- Menu Item -->
+<div class="flex flex-col sm:flex-row gap-4 group">
+<div class="w-full sm:w-24 h-24 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="h-full w-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Traditional carbonara pasta with guanciale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxGH5TVQ4lt3QOXDp4M91ghUeyHiyfMTKMwMsffJoyd8-N3VbCZgfw-0Ir4uC8hnkNsC3Ip79GQs7-TTNbisrXd4XjZ1hJRoRV0OyH4gNy8i4i_JQ27m_QeI9_JZdddbXghZHvbBOkIq-YaMkC8m2oMethr8h7eI2GEhtkW51GD4tNgCaSVUZlGdLUKgYGrgGpZYyMi19C8VcHAHxmcQ_QOK2LWrl6VQ4wcaSiDdZYtmqngaBvLwdxtdEQYXw6Kl-k1C9XIyZCQk0"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary transition-colors">Carbonara Authentica</h3>
+<span class="text-primary font-bold">€21</span>
+</div>
+<div class="flex gap-2 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-amber-500/20 text-amber-600 uppercase">Signature</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Spaghetti served with crispy guanciale, egg yolk, and a blend of Parmigiano Reggiano and Pecorino.</p>
+</div>
+</div>
+<!-- Menu Item -->
+<div class="flex flex-col sm:flex-row gap-4 group">
+<div class="w-full sm:w-24 h-24 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="h-full w-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Rigatoni pasta in a rich tomato and guanciale sauce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBk5mpARNY8yVD1OOA6SJ4cHv-jitn-KR2Q4MM_j5E17Uho1YbV4-Fzigbhr4Rj9XGL1nFLHvufqkcb_3QQw7DMekPkCIKnYHXXEABFcMCgzztI_WKFXIz8hEzJGcaNzuwAg9EzJNz5tAYg3K-ksyqA9-EKYP4vy42gYrn1Xdxip-xpN8yevSbLQsbIz148oT4FcCo9-YL_TR8KfaD7y3bwwR35xVy4IOKhumCoPuU0jpYia8POUuB-ARIeqdILgwm7a1Xkmmt2NHs"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary transition-colors">Rigatoni all’Amatriciana</h3>
+<span class="text-primary font-bold">€20</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Rigatoni in a rich tomato sauce with guanciale, spicy chili, and finished with Pecorino Romano.</p>
+</div>
+</div>
+<!-- Menu Item -->
+<div class="flex flex-col sm:flex-row gap-4 group">
+<div class="w-full sm:w-24 h-24 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="h-full w-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Classic lasagna with bolognese sauce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5AgBY9-13SkI5Wkvm0o7cFATHyBnNpzp1VsbIV70qCJLKgxk-n03AJGSI8N8KlcPeGBk2kHFKkKuSW3XAYIuIomEKVk6Z5p5Bm-3KCCKwBereyfjdKixX2UebRCYR_h8yHtoKmM8KmtbEKJU5HQaUTeeGwW40PxJq7rPl-x-Hur-tJQ6NtuPiHBlkD4yyHnd3k8ZSLipVxzNkBZ5wHXHEro_g99f25eB2yibXxx_kpw3dKu5Jp9tc0o0DS4ySSlf8lxq3svEXdl4"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary transition-colors">Lasagna Verde al Forno</h3>
+<span class="text-primary font-bold">€22</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Spinach-infused pasta layers, slow-cooked Bolognese ragù, silky béchamel, and melted mozzarella.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Pizza -->
+<section class="scroll-mt-32" id="pizza">
+<div class="flex items-center justify-between mb-8 border-l-4 border-primary pl-4">
+<div>
+<h2 class="text-3xl font-bold text-slate-900 dark:text-slate-100">Le Pizze</h2>
+<p class="text-primary font-medium italic">Wood-fired perfection with 48-hour fermented dough</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+<!-- Pizza Item -->
+<div class="flex flex-col sm:flex-row gap-4 group">
+<div class="w-full sm:w-24 h-24 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="h-full w-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Classic Margherita pizza with fresh basil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEuNasn_k_cPXwr-OBTdFAQhrMUcuTvIsReHOhKH8R59kkJ9b0FMgZ4T6lOn755aA5sObJEbYsb3OnA8uwSSLserayMq1N-Ex5MdzY0q5Wi8EE5rIG5qA_akoaDpny5pSBbm0YKcmAOz_VGsV9_tOAQOFnzO89VAtEI0eYkfXskO6H6UgalrtBhY-8Kh-9uMnHGVlkNTYA503XixAtYLyT5znM_ZE20iJmkple7zwyoS61P1g2KPPPibg2UlSC4bQbNvwuMvz4Q8s"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary transition-colors">Margherita D.O.P.</h3>
+<span class="text-primary font-bold">€16</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">San Marzano tomatoes, buffalo mozzarella from Campania, fresh basil, and extra virgin olive oil.</p>
+</div>
+</div>
+<!-- Pizza Item -->
+<div class="flex flex-col sm:flex-row gap-4 group">
+<div class="w-full sm:w-24 h-24 rounded-lg overflow-hidden shrink-0 border border-primary/10">
+<img class="h-full w-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Pizza with spicy salami and honey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFBIoYPsq5H-pjtIJUvI4Sn-4EDNa4Q9QoUJTNFWUZQy49bykaWCpbNTE6q7QJL9WKkecp6oJm2b59NvPCTCfbXGLpWZb7Ynu0BIDuyKQkT_hlw_Aak3695eARnh07sr_u8ImwpmUeOpDLeVc8lbEydJKZk_sK1HLduSfuEG8YoAzmPBJta0I4ZxN12RqujZKNUrrXu6Uzri_kfKI5mpLjiftx9LG7KC5rCfjzvttSaqtK3rIyonlW0FFV9Z9PbtX3DXUPAntqRMU"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary transition-colors">Diavola Moderna</h3>
+<span class="text-primary font-bold">€19</span>
+</div>
+<div class="flex gap-2 mb-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-bold bg-amber-500/20 text-amber-600 uppercase">Spicy</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Spicy Ventricina salami, nduja, mozzarella, and a drizzle of organic spicy honey.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Drinks Section -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<!-- Wines -->
+<section class="scroll-mt-32" id="wines">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">wine_bar</span>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Vini Pregiati</h2>
+</div>
+<div class="space-y-6">
+<div class="flex justify-between items-center border-b border-primary/10 pb-4">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Brunello di Montalcino</h4>
+<p class="text-xs text-slate-500">Tuscany, 2017</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">€110</p>
+<p class="text-[10px] text-slate-500 uppercase tracking-tighter">Bottle</p>
+</div>
+</div>
+<div class="flex justify-between items-center border-b border-primary/10 pb-4">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Pinot Grigio delle Venezie</h4>
+<p class="text-xs text-slate-500">Veneto, 2021</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">€12 / €42</p>
+<p class="text-[10px] text-slate-500 uppercase tracking-tighter">Glass / Bottle</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Cocktails -->
+<section class="scroll-mt-32" id="cocktails">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">local_bar</span>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Cocktails d'Autore</h2>
+</div>
+<div class="space-y-6">
+<div class="flex justify-between items-center border-b border-primary/10 pb-4">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Negroni Sbagliato</h4>
+<p class="text-xs text-slate-500">Campari, Vermouth Rosso, Prosecco</p>
+</div>
+<p class="text-primary font-bold">€14</p>
+</div>
+<div class="flex justify-between items-center border-b border-primary/10 pb-4">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Aperol Spritz Classico</h4>
+<p class="text-xs text-slate-500">Aperol, Prosecco, Soda, Orange</p>
+</div>
+<p class="text-primary font-bold">€12</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer Information -->
+<footer class="bg-primary/5 dark:bg-primary/5 border-t border-primary/10 py-12 px-4">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+<div>
+<h3 class="text-lg font-bold text-primary mb-4 uppercase tracking-wider">Casa di Roma</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-4">A legacy of Italian flavors since 1984. We source our ingredients directly from artisan producers across the Italian peninsula.</p>
+<div class="flex gap-4">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-4 uppercase tracking-wider">Visit Us</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-2">Via dei Condotti, 86</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-4">00187 Roma, Italy</p>
+<div class="h-32 w-full rounded-lg bg-primary/10 relative overflow-hidden">
+<img class="h-full w-full object-cover opacity-60 grayscale hover:grayscale-0 transition-all duration-700 cursor-pointer" data-alt="Stylized map of Rome city center" data-location="Rome" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9UD9UHLiz3BdB9KxSx6Nd8oFzAzqeSGz9eL_4zauxoFJAdXARFfv-iCEtuENmiXW2-lkDF-deOwiJ2WpunZcOvyMTC2aFHuqEvZRGn1tNl9RlqXcylfnW4r_knwoLijzLWRnmE_Cb5fVG3CeUh9uxbs3X7XXbzeX_cBGX0hhK1zrlzKjZ9ipQCJxshFphKgPB4hTzoEk43U7rRqZp3UelOl1JMa0jHyK7Zc-AvaJaeudHZnYGiTFP9zrdoGM1GoudLp0uv34uLJE"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<span class="material-symbols-outlined text-primary text-3xl">location_on</span>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-4 uppercase tracking-wider">Hours</h3>
+<ul class="text-sm space-y-2 text-slate-600 dark:text-slate-400">
+<li class="flex justify-between"><span>Mon - Thu</span><span>12:00 - 23:00</span></li>
+<li class="flex justify-between font-bold text-primary"><span>Fri - Sat</span><span>12:00 - 01:00</span></li>
+<li class="flex justify-between"><span>Sunday</span><span>11:00 - 22:00</span></li>
+</ul>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-primary/10 text-center">
+<p class="text-xs text-slate-500 uppercase tracking-widest">© 2024 Casa di Roma. All rights reserved.</p>
+</div>
+</footer>
+<!-- Mobile Floating Action Button (Optional for Reservation) -->
+<button class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-full shadow-2xl hover:scale-105 active:scale-95 transition-transform md:hidden">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-bold uppercase text-xs tracking-wider">Book a Table</span>
+</button>
+</div>
+</body></html>
